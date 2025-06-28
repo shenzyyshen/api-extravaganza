@@ -9,3 +9,8 @@
 - `Access-Control-Allow-Origin` tells the browser which origins are allowed
 - OpenWeatherMap doesn't set this header on direct API responses (server-to-server only)
 - CORS is only relevant in browser environments, not Python scripts
+
+## POST Requests
+- `requests.post(url, json=data)` sends JSON in the request body
+- OpenWeatherMap is a read-only API — POST returns 405 Method Not Allowed
+- POST is useful for APIs that accept data (e.g. creating resources)
