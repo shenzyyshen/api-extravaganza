@@ -14,3 +14,9 @@ Practicing HTTP requests in Python using the OpenWeatherMap API.
 - Saves the full JSON response to `weather.json`
 - Inspects the `Access-Control-Allow-Origin` header
 - Makes a `POST` request and logs the status and response body
+
+## Troubleshooting
+
+- **401 Unauthorized** — API key is invalid or not yet activated (takes ~2hrs after signup)
+- **`response.json` returns a method** — make sure to call it as `response.json()` with parentheses
+- **`weather.json` not appearing** — check that the GET request status is 200 before writing
