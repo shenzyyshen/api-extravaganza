@@ -20,3 +20,13 @@ Practicing HTTP requests in Python using the OpenWeatherMap API.
 - **401 Unauthorized** — API key is invalid or not yet activated (takes ~2hrs after signup)
 - **`response.json` returns a method** — make sure to call it as `response.json()` with parentheses
 - **`weather.json` not appearing** — check that the GET request status is 200 before writing
+
+## Project Structure
+
+```
+api-extravaganza/
+├── main.py               # Main script
+├── sample_response.json  # Example API response
+├── .env.example          # Environment variable template
+└── requirements.txt
+```
