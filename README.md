@@ -30,3 +30,10 @@ api-extravaganza/
 ├── .env.example          # Environment variable template
 └── requirements.txt
 ```
+
+## Key Learnings
+
+- How to authenticate with an API using a key in the URL
+- Difference between `GET` (fetch data) and `POST` (send data)
+- How to save API responses to a JSON file with `json.dump`
+- How HTTP response headers work and what CORS means
