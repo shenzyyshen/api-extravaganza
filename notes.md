@@ -14,3 +14,7 @@
 - `requests.post(url, json=data)` sends JSON in the request body
 - OpenWeatherMap is a read-only API — POST returns 405 Method Not Allowed
 - POST is useful for APIs that accept data (e.g. creating resources)
+
+## JSON File Output
+- `json.dump(data, file, indent=4)` writes pretty-printed JSON
+- The `with open(...)` pattern ensures the file is closed properly after writing
