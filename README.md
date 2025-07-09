@@ -37,3 +37,9 @@ api-extravaganza/
 - Difference between `GET` (fetch data) and `POST` (send data)
 - How to save API responses to a JSON file with `json.dump`
 - How HTTP response headers work and what CORS means
+
+## Run
+
+```bash
+python main.py
+```
